@@ -2,6 +2,12 @@
 
 Two small [Manim](https://www.manim.community/) animations explaining how a blockwise matrix transpose works.
 
+## Blockwise transpose
+https://github.com/user-attachments/assets/ce8aacfc-24a7-4ba6-98ec-bebda07d2c9b
+
+## On a CUDA device
+https://github.com/user-attachments/assets/37464676-e62f-4ab0-b049-fd5020649674
+
 | Scene | File | What it shows |
 | --- | --- | --- |
 | `BlockTranspose` | `block_transpose.py` | A 4×4 matrix split into 2×2 blocks: first transpose the block grid (B and C swap), then transpose inside each block. The result is the ordinary transpose. |
